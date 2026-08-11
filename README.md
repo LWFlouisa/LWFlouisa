@@ -9,7 +9,7 @@ Currently learning Francais and Japanese, to help me develop my DSL.
 ## Collaboration
 See my migration repository for details:
 
-[Migration]()
+[Migration](https://github.com/LWFlouisa/Migrating)
 
 ## Looking For
 Help with managing workload, with Awasunu, and maybe later Lhacurimosa. ( There is more rigorous vetting process for my games, as they're intended as benchmarks for my main DSL. )
